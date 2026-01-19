@@ -1,0 +1,280 @@
+header{
+    width: 100%;
+    display: inline-block;
+    padding: 30px 0px;
+    position: sticky; top: 0px;
+    margin-bottom: 20px;
+    background-color: #187f95; 
+}
+
+header .innerHeader{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+header .innerHeader .logo{
+    width: 140px;
+    height: 40px;
+}
+
+header .innerHeader .logo img{
+    width: 100%;
+}
+
+header .innerHeader nav a{
+    color: #333;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+    text-decoration: none;
+    background-color: #abffef;
+    margin: 0px 10px;
+    padding: 8px 15px;
+    border-radius: 10px;
+}
+
+header .innerHeader nav a:hover{
+    background-color: #fff;
+}
+
+.active{ background-color: #fff !important; }
+
+header .innerHeader .searchIcon{
+    background-color: #fff;
+    padding: 5px 10px;
+    border-radius: 100px;
+    width: 40%;
+}
+header .innerHeader .searchIcon div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .innerHeader .searchIcon div input{
+    width: 92%;
+    padding: 5px 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+}
+
+header .innerHeader .searchIcon div i {
+    font-size: 16px;
+    cursor: pointer;
+    color: #004757;
+    font-weight: bold;
+}
+
+
+/* Header Responsive CSS */
+@media (max-width: 575.98px) {
+    header .innerHeader .logo { margin: 15px auto; }
+
+    header .innerHeader{ 
+        display: inline-block;
+        width: 100%;
+        padding: 15px;
+    }
+
+   .searchIcon{ width: 100% !important; }
+    header .innerHeader nav { margin: 30px 0px; text-align: center; }
+}
+
+@media (min-width: 576px) and (max-width: 991px) {
+    header .innerHeader .logo { margin: 15px auto; }
+
+    header .innerHeader{ 
+        display: inline-block;
+        width: 100%;
+        padding: 15px;
+    }
+    
+   .searchIcon{ width: 100% !important; }
+    header .innerHeader nav { margin: 30px 0px; text-align: center; }
+
+}
+
+@media (min-width: 992px) and (max-width: 1199px) { }
+/* End Header Responsive CSS */
+
+
+
+.container{
+    width: 85%;
+    margin: auto;
+}
+
+.container h1{ padding: 20px 0px; color: #187f95; }
+
+.foodRecipe{
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.foodRecipe .foodRecipe-container{
+    background-color: #d3d3d3;
+    padding: 15px;
+    transition: transform 0.2s;
+}
+
+.foodRecipe .foodRecipe-container:hover{
+    transform: translateY(-8px);
+}
+
+.foodRecipe .foodRecipe-container img{ 
+    width: 100%; 
+    margin: 10px 0px; 
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.foodRecipe .foodRecipe-container h3{
+    margin: 5px 0px;
+}
+
+.foodRecipe .foodRecipe-container h4{
+    margin: 5px 0px;
+}
+
+.foodRecipe .foodRecipe-container .price-cart{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px !important;
+    transform:none !important; 
+    margin: 5px 0px;
+ }
+
+ .foodRecipe .foodRecipe-container button{
+    background-color: #187f95; 
+    border: none;
+    color: #fff;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  .foodRecipe h2{  
+    grid-column: 1 / -1; 
+    text-align: center;
+    color: #187f95;
+}
+/* Food Recipe Responsive CSS */
+@media (max-width: 575.98px) {
+    .foodRecipe{ grid-template-columns: 1fr; }
+}
+
+@media (min-width: 576px) and (max-width: 991px) {
+    .foodRecipe{ grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) { 
+    .foodRecipe{ grid-template-columns: 1fr 1fr 1fr; }
+}
+/* End Food Recipe Responsive CSS */
+
+
+
+
+
+
+
+
+
+/* Footer Page CSS */
+/* footer{
+    width: 100%;
+    display: inline-block;
+    background-color: skyblue;
+}
+footer .innerFooter{
+   width: 85%;
+   margin: auto;
+} */
+
+
+footer {
+    width: 100%;
+    background-color: #187f95;
+    color: #fff;
+    padding: 40px 0px 0px 0px;
+    margin-top: 30px;
+}
+
+.footer-container {
+  width: 85%;  
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; 
+  gap: 1.5rem;
+  margin: auto;
+}
+
+/* .footer-container .footer-box{
+   background-color: violet;
+} */
+
+.footer-box h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #fff;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul a {
+    text-decoration: none;
+    color: #fff;
+    transition: color 0.3s;
+    margin: 10px 10px;
+}
+
+.footer-box ul a:hover {
+  color: #00bcd4;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #002b35; 
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+.social-icons a:hover {
+    color: #fff;
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+    width: 100%;
+    display: inline-block;
+    text-align: center;
+    color: #aaa;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #004453;
+    font-size: 14px;
+}
